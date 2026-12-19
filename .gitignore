@@ -1,0 +1,48 @@
+# Secrets and local credentials
+.env
+.env.*
+!.env.example
+kaggle.json
+*token*
+*secret*
+*.pem
+*.key
+
+# Local databases and database backups
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.sqlite-journal
+*.bak
+
+# Datasets, media, and generated artifacts
+data/
+datasets/
+private_data/
+media/
+working/
+outputs/
+checkpoints/
+model_cache/
+models/
+*.wav
+*.mp3
+*.mp4
+*.mov
+*.avi
+
+# Python and notebook artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Common experiment outputs
+wandb/
+lightning_logs/
+runs/
